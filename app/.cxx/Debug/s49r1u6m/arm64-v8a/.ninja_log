@@ -1,0 +1,7 @@
+# ninja log v5
+8	444	0	C:/Users/navee/OneDrive/Desktop/projects/Healytrix/frontend/android/app/.cxx/Debug/s49r1u6m/arm64-v8a/CMakeFiles/cmake.verify_globs	e5a229406c7f80b4
+13	24206	8168949308546056	CMakeFiles/appmodules.dir/C_/Users/navee/OneDrive/Desktop/projects/Healytrix/frontend/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	300981ff1dcbdb34
+2	28472	8168949351026323	CMakeFiles/appmodules.dir/OnLoad.cpp.o	72129fcec6c4ec2f
+28483	30652	8168949371905098	C:/Users/navee/OneDrive/Desktop/projects/Healytrix/frontend/android/app/build/intermediates/cxx/Debug/s49r1u6m/obj/arm64-v8a/libappmodules.so	dde212f08b102945
+7	116	0	C:/Users/navee/OneDrive/Desktop/projects/Healytrix/frontend/android/app/.cxx/Debug/s49r1u6m/arm64-v8a/CMakeFiles/cmake.verify_globs	e5a229406c7f80b4
+6	59	0	C:/Users/navee/OneDrive/Desktop/projects/Healytrix/frontend/android/app/.cxx/Debug/s49r1u6m/arm64-v8a/CMakeFiles/cmake.verify_globs	e5a229406c7f80b4

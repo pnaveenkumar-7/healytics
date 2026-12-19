@@ -1,0 +1,2197 @@
+
+--- PAGE 1 ---
+October 2025 
+DARUN M K
+24BCA105
+Under the Guidance of 
+Dr. KARTHICK N, M.Sc.,MCA,M.Phil.,Ph.D.
+Assistant Professor 
+Department of Computer Applications 
+Sri Krishna Arts and Science College 
+Coimbatore 641008 
+BACHELOR OF COMPUTER APPLICATIONS 
+ HEALYTICS 
+Comprehensive Project for Computer Studies Report submitted
+in partial fulfilment for the requirement of the Degree of 
+--- PAGE 2 ---
+Certificate
+--- PAGE 3 ---
+ 
+Sri Krishna Arts and Science College
+Re-accredited by NAAC with ‘A’ grade
+Affiliated To Bharathiar University
+Kuniamuthur, Coimbatore -641008 
+This is to certify that the Comprehensive Project for Computer Studies Report entitled
+"HEALYTICS" submitted in partial fulfilment of requirements for the degree of Bachelor of
+Computer Applications is a record of Bonafide work carried out by  DARUN M K(24BCA105) and
+that no part of this has been submitted for the award of any other degree or diploma and the work has
+not been published in popular journal or magazine. 
+CERTIFICATE
+GUIDE                                                                                   HOD                                                                               DEAN
+This comprehensive project for Computer Studies Report is submitted for the Viva Voce examination
+conducted on  ______________  at Sri Krishna Arts and Science College.
+Internal Examiner                                                                                             External Examiner
+--- PAGE 4 ---
+Declaration 
+--- PAGE 5 ---
+Date: 
+ 
+Place: Coimbatore 
+Sri Krishna Arts and Science College
+Re-accredited by NAAC with ‘A’ grade
+Affiliated To Bharathiar University
+Kuniamuthur, Coimbatore -641008 
+I hereby declare that the Comprehensive Project for Computer Studies Report entitled
+“HEALYTICS" submitted in partial fulfilment of the requirements for the award of
+degree of Bachelor of Computer Applications is an original work and it has not
+previously formed the basis for the award of any Degree, Diploma, Associateship,
+Fellowship or similar titles to any other university or body during the period of my study. 
+Signature of the Candidate 
+( DARUN M K) 
+DECLARATION 
+--- PAGE 6 ---
+Acknowledgement
+--- PAGE 7 ---
+ACKNOWLEDGEMENT 
+DARUN M K 
+(24BCA105)
+The satisfaction and euphoria of the successful completion of any task would be incomplete
+without the mention of the people who made it possible, whose constant guidance and
+encouragement crowned my effort with success.
+I have been fortunate enough to secure co-operation, guidance, and assistance from a number
+of people. I am at a loss as to how to express the deep sense of gratitude I have towards all of
+them.
+I am greatly indebted to our Principal, Dr. R. JAGAJEEVAN, B.Com., MBA., M.Phil., Ph.D.
+I would like to express my gratitude to our Dean, Dr. K. S. JEEN MARSELINE, MCA.,
+M.Phil., Ph.D., and our HoD, Dr. B. ANUJA BEATRICE, MCA., M.Phil., Ph.D., who have
+given permission for the fulfilment of this venture.
+I would like to express my gratitude to my guide, Dr. KARTHICK N, M.Sc., MCA.,
+M.Phil.,Ph.D. Assistant Professor, Department of Computer Applications, for his invaluable
+support and guidance throughout my career in the college during my Comprehensive Project
+for Computer Studies.
+I would like to express my sincere thanks to the God Almighty for His constant love and grace
+that He has bestowed upon me.
+Finally, I thank my parents, family members, and my beloved friends for their moral support
+and encouragement, without which I would not have been able to follow my dreams.
+--- PAGE 8 ---
+Abstract 
+--- PAGE 9 ---
+ABSTRACT 
+ 
+Healytics is an AI-powered recovery and wellness platform designed to support athletes and
+individuals recovering from physical injuries as well as the emotional challenges that often
+accompany them. Many people find rehabilitation difficult due to limited access to
+professional guidance, costly therapy sessions, or inconsistent support. Healytics addresses
+these challenges by offering an accessible, mobile-based solution that combines guided exercise
+routines, instructional videos, real-time AI feedback, and adaptive recovery plans that evolve
+with the user’s progress. The platform ensures that recovery is structured, personalized, and
+achievable for everyone, regardless of their level of experience or access to experts.
+What sets Healytics apart is its personalized and empathetic approach. Using AI, the platform
+analyzes a user’s injury type, recovery stage, and personal needs to recommend the most
+suitable exercises while minimizing the risk of mistakes or further injury. Unique voice-based
+emotional check-ins allow users to express how they feel verbally, and the AI interprets tone,
+mood, and emotional cues to provide meaningful encouragement and support. An interactive
+dashboard tracks both physical progress and emotional well-being, while community features
+allow users to connect with others on similar journeys, share achievements, discuss challenges,
+and motivate one another.
+Whether recovering from minor injuries, overcoming major physical setbacks, or striving to
+regain peak athletic performance, Healytics combines expert guidance, AI-driven
+personalization, and community support to deliver a holistic recovery experience. By
+integrating physical rehabilitation with emotional resilience, the platform helps users rebuild
+confidence, maintain motivation, and stay consistent throughout their journey. With global
+accessibility and affordability, Healytics is not just a recovery tool—it is a comprehensive
+companion that empowers users to achieve long-term wellness, strength, and mental well-
+being, making recovery a guided, encouraging, and rewarding process for all.
+--- PAGE 10 ---
+Table Of Contents 
+--- PAGE 11 ---
+TABLE OF CONTENTS 
+CHAPTER 
+NO 
+1 
+2 
+3
+ 3.1 
+4 
+4.1
+ 5 
+5.1
+ 5.2 
+6 
+6.1
+ 6.2 
+6.3 
+6.4 
+6.5 
+7 
+7.1 
+7.2 
+7.3 
+7.4 
+7.5 
+8 
+9 
+10
+ 11 
+12 
+CONTENTS 
+INTRODUCTION 
+PROJECT OVERVIEW AND OBJECTIVE
+BACKGROUND STUDY 
+STUDY ON EXISTING SYSTEM 
+PROPOSED SYSTEM 
+DEFINING THE PROBLEM 
+SYSTEM SPECIFICATION 
+SOFTWARE SPECIFICATION
+HARDWARE SPECIFICATION 
+SYSTEM DESIGN AND DEVELOPMENT
+        DATA FLOW DIAGRAM
+        ENTITY RELATIONSHIP DIAGRAM                   
+        INPUT DESIGN 
+        OUTPUT DESIGN
+        DATABASE DESIGN 
+SYSTEM TESTING 
+UNIT TESTING 
+INTEGRATION TESTING 
+SYSTEM TESTING 
+USER ACCEPTANCE TESTING 
+VALIDATION TESTING 
+SYSTEM IMPLEMENTATION AND MAINTENANCE 
+CONCLUSION
+FUTURE ENHANCEMENTS
+BIBLIOGRAPHY 
+APPENDIX
+DATA FLOW DIAGRAM
+ENTITY RELATIONSHIP DIAGRAM
+DATABASE DESIGN
+SAMPLE SCREEN SHOTS
+SOURCE CODE 
+A
+B
+C
+D
+E 
+PAGE NO 
+21
+21
+22
+23
+24
+28
+34
+1
+2
+3
+3
+4
+4
+7
+7
+7
+10
+10
+11
+12
+12
+13
+15
+15
+16
+16
+16
+16
+17
+19
+20
+--- PAGE 12 ---
+Introduction
+--- PAGE 13 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS
+1 
+1. INTRODUCTION 
+      Healytics is an app designed to help people during the stage of recovery that often
+comes after hospital visits or physiotherapy sessions are over. Many people find this
+period challenging because it is not always clear what exercises to do, how to stay safe, or
+how to maintain motivation. Healytics was created to guide users through this process,
+offering easy-to-follow routines, progress tracking, and emotional support to make
+recovery feel less overwhelming. Whether it is someone regaining strength after a minor
+injury or an athlete trying to return to full training, the app adjusts to the needs and pace
+of each individual. Its simple and friendly interface allows users to focus on healing
+without being distracted or confused by complicated menus. The app also gives helpful
+tips, reminders, and suggestions along the way, so users feel supported every step of the
+journey.
+     What makes Healytics truly stand out is that it is built specifically for the post-
+recovery phase. Instead of generic exercises, the app uses AI to personalize routines and
+provide real-time feedback, helping users perform movements correctly and safely.
+Recovery is not just physical, and Healytics understands that. Through voice-based
+emotional check-ins, users can share how they are feeling and receive encouragement and
+guidance that keeps them motivated. This human touch reduces stress, builds confidence,
+and reassures users that they are not alone in their recovery. By combining science-
+backed exercises with emotional support, Healytics creates a holistic approach that
+addresses both the body and the mind, helping people feel stronger, more confident, and
+more in control of their healing process.
+     Healytics also focuses on connection and community. Recovery can feel lonely,
+especially when friends or family cannot fully understand the challenges being faced.
+Through the app, users can share milestones, celebrate progress, and connect with others
+going through similar experiences. This sense of togetherness adds motivation and makes
+the healing process more engaging and rewarding. By blending expert guidance, AI-
+driven personalization, emotional support, and community interaction, Healytics
+becomes more than just a tool; it is a companion that helps users regain strength,
+confidence, and resilience. In this way, the app transforms post-recovery into a journey of
+growth, encouragement, and long-lasting well-being, helping users feel empowered to
+continue living active and fulfilling lives.
+--- PAGE 14 ---
+Project Objective
+--- PAGE 15 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS  2
+  2. PROJECT OVERVIEW AND OBJECTIVE 
+Project Overview:
+    Healytics is an innovative app designed to transform the post-recovery experience
+for individuals recovering from injuries, surgeries, or medical treatments. Often, after
+hospital visits or physiotherapy sessions end, people are left uncertain about how to
+continue their recovery safely and effectively. Healytics bridges this gap by providing
+structured guidance, personalized routines, progress tracking, and emotional support.
+The app is user-friendly and accessible, ensuring that anyone, regardless of age or
+experience, can navigate their recovery journey without feeling overwhelmed.
+    The app adapts to each user’s needs, whether it is someone gradually regaining
+strength after a minor injury or an athlete returning to professional training. With AI-
+powered real-time feedback, voice-based emotional check-ins, and an intuitive
+dashboard, users can monitor their progress, stay motivated, and receive support
+tailored specifically to them. Healytics also encourages emotional well-being, building
+confidence and resilience alongside physical recovery.
+     Healytics is designed to make recovery easier, more structured, and engaging. By
+combining professional guidance, AI-driven personalization, and community support,
+it helps users regain strength, confidence, and independence. Whether someone is just
+starting their recovery journey or looking to maintain and improve their abilities,
+Healytics offers all the tools, guidance, and encouragement needed to achieve a safe,
+effective, and fulfilling recovery.
+Project Objective:
+To Provide Comprehensive and Accessible Post-Recovery Support
+To Enhance User Experience and Engagement
+To Ensure Continuous Improvement in Recovery Guidance
+To Ensure Flexibility and Accessibility for Users of All Levels
+--- PAGE 16 ---
+Background Study 
+--- PAGE 17 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS  3
+3.BACKGROUND STUDY 
+ 
+      Digital health and recovery platforms have transformed the way people manage their
+post-injury or post-surgery rehabilitation. Specialized guidance is now more accessible and
+personalized than ever before. However, when it comes to post-recovery care, there is a
+growing need for platforms that can provide structured, reliable, and comprehensive support.
+While general fitness apps exist, they often fail to address the unique challenges of recovery,
+including gradual physical improvement, safety, motivation, and emotional well-being.
+Coupled with advances in technology, this demand has led to the creation of platforms like
+Healytics, which aim to combine expert guidance with user-friendly digital access.
+        The need for Healytics was significant. It is designed to provide clear, personalized, and
+high-quality recovery content for individuals at different stages of healing. From gentle initial
+movements to advanced post-recovery exercises, the app covers a wide range of needs to
+ensure users receive guidance appropriate to their current abilities and pace. Healytics
+emphasizes safety, progression, and motivation, while also integrating emotional check-ins
+and community support. Its intuitive interface and structured routines make it easy for users
+to follow, track progress, and remain engaged throughout their recovery. Healytics is
+therefore an essential companion for anyone looking to regain strength, mobility, and
+confidence in a guided, supportive way.
+3.1 STUDY ON EXISTING SYSTEM
+         Many existing health and fitness platforms provide exercise routines, wellness tips, and
+rehabilitation guides. Some apps or physiotherapy websites offer programs for a range of
+users, from beginners to advanced practitioners, and include features such as reminders,
+instructional content, and progress tracking. While these platforms make general guidance
+accessible, they are not specifically designed for post-recovery care. Users often face
+challenges such as unclear progression paths, lack of personalized routines, and minimal
+emotional or motivational support, which are essential for a successful and safe recovery.
+DRAWBACKS OF EXISTING SYSTEMS:
+Limited personalization for individual recovery needs
+Minimal emotional or motivational support
+Generic exercise programs with little guidance
+No clear, structured recovery paths
+--- PAGE 18 ---
+Proposed System 
+--- PAGE 19 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS  4
+4. PROPOSED SYSTEM 
+Healytics is designed to make the post-recovery journey easier, safer, and more motivating.
+The app provides recovery plans that are personalized for each user’s needs, pace, and
+abilities, ensuring they progress safely without feeling overwhelmed. Its simple and intuitive
+interface allows users to find exercises, track progress, check their emotional well-being, and
+connect with a supportive community in one place. Every exercise comes with clear
+instructions and video demonstrations, helping users perform them correctly and avoid
+injuries. Healytics also includes mood check-ins and community support, so users are not just
+recovering physically, but also staying emotionally balanced. With real-time progress tracking
+and personalized recommendations, the app guides users step by step, making recovery
+structured, engaging, and empowering.
+Benefits of the Proposed System
+Personalized recovery routines for different levels of post-injury or post-surgery
+rehabilitation.
+Easy-to-use interface that makes navigation and access to content simple.
+Community chat and forums for sharing experiences, asking questions, and staying
+motivated.
+Mood check-ins for emotional support and encouragement.
+Progress tracking with visual charts and metrics to monitor improvements.
+Structured and safe exercise routines for steady recovery.
+4.1 DEFINING THE PROBLEM
+After hospital visits or physiotherapy sessions, many people struggle with continuing their
+recovery at home. They often lack guidance, motivation, and clear routines, which can slow
+down progress or even lead to setbacks. Healytics solves these problems by breaking down
+the system into modules that cover every aspect of post-recovery care:
+--- PAGE 20 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS  5
+MODULES 
+User Module
+ The User Module lets people create accounts, log in securely, and manage their
+profiles. Users can enter personal details, track their recovery level, and view their
+overall progress. A personalized dashboard gives them a clear snapshot of ongoing
+exercises, mood check results, and recommended next steps, helping them stay
+organized and motivated throughout their recovery.
+Exercise Module
+ The Exercise Module is the heart of Healytics. It contains all recovery routines, from
+gentle beginner movements to advanced post-recovery exercises. Each routine
+includes step-by-step instructions, video demonstrations, and safety tips. Exercises are
+categorized by difficulty and body part, making it easy to follow a progression that
+suits each user’s abilities. Administrators or qualified therapists can update, add, or
+remove exercises to ensure the content is always safe, relevant, and effective.
+Community Chat and Forum Module
+ Recovery can sometimes feel lonely. The Community module helps users connect
+with others going through similar experiences. Users can ask questions, share
+progress, exchange tips, and celebrate milestones together. Forums are moderated to
+keep discussions safe and positive, while chat features allow real-time interaction and
+support, creating a motivating and encouraging environment.
+Mood Check Module
+ Recovery isn’t just physical it is also emotional. The Mood Check module lets users
+record their feelings regularly. By monitoring mood patterns, the app can provide
+encouragement, suggest adjustments to routines, and recommend community
+engagement when needed. This feature helps users stay emotionally balanced and
+motivated while recovering.
+User Progress Module
+ The Progress Module tracks completed exercises, mobility improvements, and
+recovery milestones. Users can see their progress visually through graphs and charts,
+set goals, and receive reminders to complete routines. This not only motivates users
+but also allows therapists or caregivers to monitor recovery and give feedback if
+needed.
+--- PAGE 21 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 6
+Admin Module
+The Admin Module provides administrators with secure access to oversee and manage
+the Healytics platform. Through this module, admins can log in with special credentials
+and monitor user activity, including viewing recovery progress, exercise completion, and
+mood check-ins. They have the ability to add new users, update profiles, or remove
+accounts when necessary, ensuring the app remains safe, supportive, and well-organized.
+Additionally, admins can collaborate with therapists to update or remove exercises,
+introduce new routines, and maintain the overall quality of the content. By managing
+users and keeping the recovery resources relevant, the Admin Module ensures that
+Healytics runs smoothly and continues to deliver a positive experience for all users.
+--- PAGE 22 ---
+System Specification 
+--- PAGE 23 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 7
+5. SYSTEM SPECIFICATION 
+5.1 SOFTWARE SPECIFICATIONS
+               Operating System : Windows 11
+                Front End : React Native
+                Back End : Python
+                Database : Firebase
+5.2 HARDWARE SPECIFICATIONS
+                Processor : Intel i5 12th Gen
+                Hard Disk : 512 GB
+                RAM : 16 GB
+                Monitor : 15’’ Color Monitor
+                Keyboard : HCL 107 keys + 18 buttons
+Application Specification
+Backend – Python
+      Python is a powerful, high-level programming language widely used for web applications,
+AI, and data-driven platforms. It is popular for backend development due to its readability,
+vast library support, and easy integration with databases and APIs.
+Uses
+ • Handles server-side logic and business rules
+ • Connects with databases and APIs securely
+ • Supports AI/ML features like mood analysis in Healytics
+ • Ensures scalability and reliability of backend services
+Advantages
+ • Simple and easy-to-learn syntax
+ • Large library ecosystem (Django, Flask, FastAPI)
+ • High performance and flexibility
+ • Strong community support and regular updates
+--- PAGE 24 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 8
+Features
+  Cross-platform support (Windows, Linux, macOS)
+ Open-source and free to use
+ Strong data handling and security features
+ Can easily integrate with Firebase and third-party tools
+Frontend – React Native
+         React Native is an open-source framework created by Facebook that allows
+developers to build mobile applications using JavaScript and React. It enables the
+development of cross-platform apps with a single codebase.
+Uses
+ • Builds user-friendly mobile interfaces
+ • Provides interactive components like chat, mood check, progress tracking
+ • Enables cross-platform development (Android & iOS)
+ • Supports real-time UI updates for recovery progress
+Advantages
+ • Single codebase for multiple platforms
+ • Rich collection of UI components
+ • Fast development with hot-reloading
+ • Strong community and ecosystem support
+Features
+ Cross-platform compatibility
+ Open-source and widely adopted
+ Seamless integration with Firebase
+  Supports animations, navigation, and multimedia
+Database – Firebase
+        Firebase is a cloud-hosted NoSQL database developed by Google. It provides
+real-time synchronization, secure authentication, and easy integration with mobile
+and web applications.
+--- PAGE 25 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 9
+Uses
+ • Stores user profiles, exercise plans, and recovery data
+ • Tracks real-time progress and activity logs
+ • Manages chat and community forum data
+ • Handles secure user authentication and mood check-ins
+Advantages
+ • Real-time database updates
+ • Easy integration with React Native and Python
+ • Scalable cloud-based storage
+ • Built-in authentication and security features
+Features
+ Real-time synchronization across devices
+ Cross-platform data access
+ High scalability for large user bases
+ Integration with Google Cloud services
+--- PAGE 26 ---
+System Design and
+Development 
+--- PAGE 27 ---
+6. SYSTEM DESIGN AND DEVELOPMENT 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 10
+6.1. DATA FLOW DIAGRAM 
+Represents An Entity 
+• Which Shows Data Flow 
+     Adata Flow diagram (DFD) isaprocess-orientation representation of an
+application system. It is a picture of the movement of data between external
+entities and the process and data stores within a system. It is a graphical
+representation of the "flow" of data through an information system. DFDs can
+also be used for the visualization of data processing. It provides no information
+about the timing of processes, or about whether processes will operate in sequence
+or in parallel. It is an element of structured analysis.  It is graphical representation
+of a system or a system or a portion of a system. 
+The components of a typical dataflow diagram are as follows, 
+The Entity. 
+The Process. 
+The Flow. 
+The Data Store. 
+The Terminator. 
+The symbols appearing in the DFD has been explained below: 
+         Represents A Process 
+•
+•
+--- PAGE 28 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 11
+•
+•
+•
+Entity
+Relationship
+Shows Data Source
+The Entity-Relationship (ER) model is a conceptual data model that views the
+real world as entities and relationships. A basic component of the model is the
+EntityRelationship diagram, which is used to visually represent data objects.
+The model has been extended and today it is commonly used for database
+design. The entity relationship diagram is based on a perception of real world
+that consists of a collection of basic objects, called entities and of relationship
+among the objects. Entities are described in a database by a set of attributes.
+The set of all entities of the same type, and the set of all relationships of the
+same type, are termed as an entity set, and relationship set respectively. 
+The overall logical structure of a database can be expressed graphically by an entity
+relationship diagram, which is built up using the notations 
+Features of ER Model are 
+It maps well to relational model. 
+It is simple and easy to understand with minimum of training. Therefore, database 
+designer to communicate with the end user can use the model. 
+In addition, the model can be used as a design plan by the database to implement
+a data  model in specific database management software. 
+ER Diagram Symbols
+6.2. ENTITY RELATIONSHIP DIAGRAM 
+--- PAGE 29 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 12
+• Attributes
+Outputs are the most important and direct source of information to the customer
+and management. Intelligent output design will improve the system's relationship
+with the user and help in decision making. Outputs are used to make permanent
+hard copy of the results for later consultation. The output generated by the
+system is often regarded as the criteria for evaluating the performance of the
+system. The output design was based on the following factors. 
+Usefulness determining the various outputs to be printed to the system user. 
+ Differentiating between the outputs to be displayed and those to be printed. 
+ The format for the presentation of the output. 
+Input Design converts the user-oriented inputs to computer-based formats.
+Inaccurate input data are the most common cause of errors in data processing.
+Error data entered by the data operator can be controlled by the input design. The
+goal of designing input is to make the data entry easy, logical and as free from
+errors as much as possible. The proposed system is completely menu-driven. It is a
+powerful tool for interactive design. It helps the user comprehend the range of
+alternatives available and also prevents them from making an invalid selection. All
+entry screens are interactive in nature. It has been designed taking into account all
+the constraints of the end-user. 
+Some other features included are: ➢  The form title clearly states the purpose of the
+form 
+Adequate space is given for data entry 
+Data Validation is done for eliminating duplicate entries 
+6.3. INPUT DESIGN 
+6.4. OUTPUT DESIGN 
+--- PAGE 30 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 13
+For the proposed system, it is necessary that the output should be compatible with
+the existing manual reports. The outputs have been formatted with this
+consideration in mind. The outputs are obtained after all the phase, from the
+system can be displayed or can be produced in the hard copy. The hard copy is
+highly preferred since it can be used by the controller section for future reference
+and it can be used for maintaining the record. 
+The general theme behind a database is to handle information in an integrated
+manner. There is none of the artificiality that is normally embedded in separate
+files or applications. A database is collection of interrelated data stored with
+minimum redundancy to serve many users quickly and efficiently. The general
+objective is to make information access easy, quick, inexpensive and flexible for the
+user. In a database environment, common data are available which several
+authorized users can use. The concept behind a database is an integrated collection
+of data and provides a centralized access to the data from the program. It makes
+possible to treat data as a separate resource. 
+• While designing database, several objectives must be considered: 
+ Controlled redundancy 
+ Data Independence 
+More information at low cost 
+ Accuracy and Integrity 
+ Recovery from failure 
+ Privacy and security 
+ Performance 
+6.5. DATABASE DESIGN 
+--- PAGE 31 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 14
+• Steps for Table Design: 
+State what kind of information we need to handle to get the desired output. 
+ Find out what information is needed for fields (i.e.) field type, size etc. 
+Remove any data items, which is redundant. 
+Table have one to one relationship needs a primary key field. 
+Tables have one to many relationships needs to add a foreign key field to the
+table to match the primary key field table. 
+--- PAGE 32 ---
+System Testing 
+--- PAGE 33 ---
+7. SYSTEM TESTING 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 15
+Unit testing focuses verification efforts on the smallest unit of software design, the
+module. This is also known as “Module Testing” The modules are tested
+separately this testing is carried out during programming stage itself. In this step
+each module is foundtobe working satisfaction as regard to the expected output
+from the module. 
+Testing is a series of different tests that whose primary purpose is to fully exercise
+the computer-based system. Although each test has a different purpose, all work
+should verify that all system element has been properly integrated and performed
+allocated function. Testing is the process of checking whether the developed system
+works according to the actual requirement and objectives of the system. The
+philosophy behind testing is to find the errors. A good test is one that has a high
+probability of finding an undiscovered error. A successful test is one that uncovers
+the undiscovered error. Test cases are devised with this purpose in mind. A test
+case is a set of data that the system will process as an input. However, the data are
+created with the intent of determining whether the system will process them
+correctly without any errors to produce the required output. 
+• Types of Testing 
+Unit Testing 
+ Integration Testing 
+ System Testing
+  User Acceptance Testing
+  White Box Testing 
+ Black Box Testing 
+ Validation Testing 
+The testing used in the proposed system are: 
+7.1 Unit Testing
+--- PAGE 34 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 16
+ 7.3 System Testing
+ 
+ 7.5 Validation Testing
+ 
+ 7.2 Integration Testing
+ 7.4 User Acceptance Testing
+ 
+User acceptancetesting of a system is the key factor for the success of any
+system. The system under consideration is tested for user acceptance by
+constantly keep in touch with the prospective system user at time of developing
+and making changes wherever required. 
+Integration testing focuses on the design and construction of the software
+architecture. Data can be lost across an interface one module can have adverse
+effect on another sub functions and show on. Thus, integration testing is a
+systematic technique for constructing test to uncover errors associated with in the
+interface. In this project, all the modules are companied and then the entire
+program is tested as a whole.
+Softwaretesting is a critical element of software quality assurance that
+represents the ultimate review of specifications, design and coding. The user
+tests the developed system and changes are made according to their needs.
+The testing phase involves the testing of developed system using various
+kinds of data. It involves user training, system testing and successful running
+of the developed system. 
+Validation testingis the requirement established as a part of software requirement
+analysis is validated against the software that has been constructed. This test
+provides the final assurance whether the software needs all functional, behavioral
+and performance requirements. Thus, the proposed system under consideration
+has been tested by using validation testing and found to be working satisfactory. 
+--- PAGE 35 ---
+System Implementation and
+Maintenance 
+--- PAGE 36 ---
+8.  SYSTEM IMPLEMENTATION AND
+MAINTENANCE 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 17
+SYSTEM IMPLEMENTATION
+      The implementation of Healytics is the stage where vision turns into reality.
+After carefully planning the features, workflows, and technical structure, the app
+is brought to life by developing each module step by step. This involves building
+the user management system, where athletes can securely sign up and log in,
+followed by integrating personalized exercise routines, AI-driven mood check-ins,
+and progress tracking dashboards. The community features, such as group chat
+and discussion forums, are also established to provide emotional support and
+motivation. Each module is tested separately (unit testing) to ensure accuracy and
+stability before being combined into a fully functional system. 
+        Once the modules are integrated, the focus shifts to user experience. Healytics
+is designed with athletes in mind, especially those dealing with injuries and
+emotional setbacks. The interface is clean, simple, and motivating—making it
+easy to record workouts, monitor recovery, or share progress in the community.
+At this stage, visual elements such as icons, color schemes, and notifications are
+also fine-tuned to create a supportive and uplifting environment. The app does
+not just aim to work technically but also to make users feel understood,
+encouraged, and guided at every step of their healing journey.
+    The final step of implementation is deployment. After rigorous testing,
+Healytics is launched so athletes can begin using it in real-world conditions. Early
+usage is closely monitored to identify any issues, gather user feedback, and apply
+quick fixes where needed. Deployment also includes setting up the backend on
+secure servers, ensuring data is safely stored, and providing smooth connectivity
+between the app and the database. Successful implementation means that
+Healytics is no longer just an idea but a working companion for athletes—helping
+them track their physical recovery, monitor mental health, and stay motivated
+through challenges.
+--- PAGE 37 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 18
+SYSTEM MAINTENANCE
+           While implementation is about bringing Healytics to life, system
+maintenance ensures that it continues to thrive in the long term. As with any
+application, challenges like bugs, server issues, or compatibility problems may
+arise over time. Maintenance involves addressing these issues quickly to
+ensure the app runs smoothly without interrupting the user experience.
+Regular updates are also provided to keep the app compatible with the latest
+devices, operating systems, and security standards. This makes sure that
+Healytics stays reliable and safe for all athletes.
+         Maintenance also focuses on listening to users and adapting. Athletes
+are the heart of Healytics, and their feedback shapes how the app evolves. If
+users request more interactive exercise tutorials, enhanced mood-tracking
+features, or new community tools, these suggestions are carefully considered
+and integrated. This human-centered approach means the app is not static—it
+grows and adapts along with the athletes who depend on it. By doing so,
+Healytics maintains its relevance and continues to be a trusted recovery
+companion.
+         Finally, maintenance prepares Healytics for future innovation.
+Technology is rapidly advancing, and features like AI-based voice assistants,
+wearable fitness integration, or advanced analytics may soon become
+essential. Regular maintenance ensures the app is ready to adopt these
+innovations without disruption. Alongside this, important tasks such as
+frequent backups, data encryption, and performance monitoring are carried
+out to safeguard user data and enhance speed. In the long run, this consistent
+attention keeps Healytics strong, secure, and supportive—ensuring that it not
+only helps athletes recover today but also remains their partner in resilience
+and motivation for years to come.
+--- PAGE 38 ---
+Conclusion 
+--- PAGE 39 ---
+9. CONCLUSION 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 19
+Healytics isn’t just another app it’s more like a good friend who’s right there with you
+through every step of your recovery. Whether you’re a serious athlete, someone who
+plays for fun, or simply healing from an injury or surgery, Healytics makes the whole
+process feel easier and less overwhelming. It creates a recovery plan tailored just for
+you, keeps track of how you’re doing, and uses smart AI to help you stay motivated
+and on track. But Healytics knows recovery isn’t just about the body it cares about
+your mind and emotions too. That’s why it lets you check in with your voice and offers
+a chatbot that listens, encourages you, and helps you stay positive when things get
+tough or motivation dips. This emotional support can make a huge difference
+especially on days when progress feels slow or setbacks happen.
+What really sets Healytics apart is how it brings everything together healing your body
+supporting your emotions and connecting you with others who truly understand what
+you’re going through. Recovery can often feel lonely and frustrating but with
+Healytics you become part of a caring community where you can share your progress,
+draw inspiration from others, and celebrate even the smallest wins that make a big
+difference over time. The app is designed to be easy to use, uplifting, and genuinely
+supportive at every turn. It helps you build not just physical strength but also
+confidence and resilience. Healytics isn’t just about getting back to where you were
+before your injury it’s about coming back stronger, more confident, and knowing deep
+down that you’re never alone on your journey to healing.
+--- PAGE 40 ---
+Future Enhancements 
+--- PAGE 41 ---
+10. FUTURE ENHANCEMENTS
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 20
+In the future, Healytics aims to evolve into an even more personalized and
+attentive recovery partner that truly understands your individual journey.
+Leveraging advanced AI, the app will create dynamic recovery plans that adjust
+based on your progress, feelings, and needs. This means you’ll get exercises,
+motivation, and check-ins tailored specifically to where you are in your
+recovery, making it feel like having a dedicated coach who supports you in real
+time. This personalized approach helps keep you on track without feeling
+overwhelmed or stuck in generic routines.
+Healytics also plans to deepen its focus on mental wellness by introducing
+features like guided relaxation exercises, voice-activated motivation sessions,
+and enhanced mood tracking. These tools will help you maintain a healthy
+balance between body and mind throughout your healing process. The
+community aspect will grow as well, with interactive forums, group challenges,
+and live sessions led by recovery experts, giving you more ways to connect,
+share, and stay inspired. On top of that, the app will become more accessible
+with multilingual support, offline functionality for those with limited internet,
+and improved performance for a smoother user experience. All these
+enhancements will help Healytics continue to be more than just an app  it will be
+your trusted friend and guide, helping you heal stronger, smarter, and with
+confidence every step of the way.
+--- PAGE 42 ---
+Bibliography 
+--- PAGE 43 ---
+11. BIBLIOGRAPHY 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 21
+Book References
+ A. Learning Python – Mark Lutz
+ B. Python Crash Course – Eric Matthes
+ C. Fluent Python – Luciano Ramalho
+ D. Programming React Native – Bonnie Eisenman
+ E. React Native in Action – Nader Dabit
+ F. Fullstack React Native – Devin Abbott & Houssein Djirdeh
+ G. Firebase Essentials – Neil Smyth
+ H. Firebase in Action – Mike McDonald & Nick Laurenti
+ I. Cloud Firestore for Mobile Apps – Chris Esplin
+ J. Mobile App Development with React Native – Akshat Paul & Abhishek
+Nalwaya
+Websites
+ I. https://reactnative.dev/docs/getting-started
+II. https://firebase.google.com/docs
+III. https://www.python.org/doc/
+IV. https://developer.mozilla.org/en-US/docs/Web/JavaScript
+V. https://www.w3schools.com/python/
+--- PAGE 44 ---
+Appendix 
+--- PAGE 45 ---
+A. DATA FLOW DIAGRAM 
+12.  APPENDIX 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 22
+Symptom Input 
+Symptom Tracking
+Exercise Entry
+Exercise Log
+Emotion Input
+Recorded Emotional
+State
+User Message
+Chat Thread 
+View Request
+Progress
+Data Display
+Admin Query
+User Access
+Log
+--- PAGE 46 ---
+B. ENTITY RELATIONSHIP DIAGRAM 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 23
+--- PAGE 47 ---
+C. DATABASE DESIGN 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 24
+Column Data Type Constraint Description
+user_id INT(11) PRIMARY KEY Unique user ID
+name VARCHAR(100) NOT NULL Name of the user
+email VARCHAR(100) NOT NULL Email of the user
+password VARCHAR(10) NOT NULL Password of the user
+age INT(3) NULL Age of the user
+gender VARCHAR(10) NULL Gender of the user
+profile VARCHAR(200) NULL Profile information
+1. User Table
+Primary Key: user_id
+2. Symptoms Table
+Primary Key: symptom_id
+Column Data Type Constraint Description
+symptom_id INT(11) PRIMARY KEY Unique symptom ID
+user_id INT(11) NOT NULL Linked User ID (FK)
+symptom_type VARCHAR(50) NOT NULL Type of symptom
+intensity INT(3) NOT NULL Intensity level
+duration INT(5) NULL Duration of symptom
+(minutes)
+location VARCHAR(100) NULL Location of symptom
+relief_method VARCHAR(200) NULL Relief method used
+recorded_on DATETIME NULL Date/Time recorded
+--- PAGE 48 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 25
+3. Chat Messages Table
+Primary Key: message_id
+Column Data Type Constraint Description
+message_id INT(11) PRIMARY KEY Unique message ID
+user_id INT(11) NOT NULL Linked User ID (FK)
+message_text TEXT NOT NULL Chat message
+content
+sent_on DATETIME NULL Date/Time of the
+message
+4. Exercises Table
+Primary Key: exercise_id
+Column Data Type Constraint Description
+exercise_id INT(11) PRIMARY KEY Unique exercise ID
+name VARCHAR(50) NOT NULL Exercise name
+description TEXT NULL Exercise description
+video_url VARCHAR(200) NULL Video tutorial URL
+difficulty_lvl VARCHAR(20) NULL Difficulty level
+target_muscle VARCHAR(100) NULL Targeted muscles
+recommended_rep VARCHAR(50) NULL Recommended
+repetitions
+--- PAGE 49 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 26
+5. User-Exercises Table
+Primary Key: user_exercise_id
+Column Data Type Constraint Description
+user_exercise_id INT(11) PRIMARY KEY Unique record ID
+user_id INT(11) NOT NULL Linked User ID (FK)
+exercise_id INT(11) NOT NULL Linked Exercise ID
+(FK)
+completed_on DATETIME NULL Completion date
+rating INT(2) NULL User rating (1–10)
+feedback_comment TEXT NULL User feedback
+feedback_category VARCHAR(50) NULL Feedback category
+6. Voice Logs Table
+Primary Key: voice_log_id
+Column Data Type Constraint Description
+voice_log_id INT(11) PRIMARY KEY Unique voice log ID
+user_id INT(11) NOT NULL Linked User ID (FK)
+file_url VARCHAR(200) NOT NULL File storage path/URL
+emotion_result VARCHAR(50) NULL Emotion analysis
+result
+recorded_on DATETIME NULL Recording timestamp
+--- PAGE 50 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 27
+7. Progress Table
+Primary Key: progress_id
+Column Data Type Constraint Description
+progress_id INT(11) PRIMARY KEY Unique progress
+record ID
+user_id INT(11) NOT NULL Linked User ID (FK)
+date_checked DATE NULL Date checked
+symptom_score INT(3) NULL Score based on
+symptoms
+exercise_score INT(3) NULL Score based on
+exercises
+mood_status VARCHAR(50) NULL Mood status
+ai_summary TEXT NULL AI-generated
+progress note
+8. Admin Table
+Primary Key: admin_id
+Column Data Type Constraint Description
+admin_id INT(11) PRIMARY KEY Unique admin ID
+name VARCHAR(50) NOT NULL Admin name
+email VARCHAR(50) NOT NULL Admin email
+password VARCHAR(20) NOT NULL Admin password
+age INT(3) NULL Admin age
+gender VARCHAR(10) NULL Admin gender
+profile VARCHAR(200) NULL Profile details
+user_id INT(11) NOT NULL Linked User ID (FK)
+progress_id INT(11) NOT NULL Linked Progress ID
+(FK)
+--- PAGE 51 ---
+ SAMPLE SCREENSHOTS 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 28
+D.
+• Login Page
+Register Page •
+--- PAGE 52 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 29
+• Home Page
+User Profile•
+--- PAGE 53 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 30
+• Emotion check
+Exercise•
+--- PAGE 54 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 31
+•
+•
+Live Chat
+Community Forum
+--- PAGE 55 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 33
+• AI Chat
+Admin Page•
+--- PAGE 56 ---
+E. SOURCE CODE
+• 
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 34
+Login.tsx
+import React, { useState } from 'react';
+import { useAuth } from '../contexts/AuthContext';
+import { useNavigate } from 'react-router-dom';
+import { Eye, EyeOff, Heart, Activity, User, UserCheck, AlertCircle } from 'lucide-react';
+const Login: React.FC = () => {
+  const [isLogin, setIsLogin] = useState(true);
+  const [formData, setFormData] = useState({
+    email: '', password: '', name: '', userType: 'Patient',
+    age: '', gender: '', phone: '', emergencyContact: '',
+    injuryType: '', goals: '', medicalHistory: ''
+  });
+  const [showPassword, setShowPassword] = useState(false);
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [passwordStrength, setPasswordStrength] = useState('');
+  const { login, register } = useAuth();
+  const navigate = useNavigate();
+  // Password validation
+  const validatePassword = (pwd: string) => {
+    if (pwd.length < 8 || !/[a-z]/.test(pwd) || !/[A-Z]/.test(pwd) || !/\d/.test(pwd)) {
+      setPasswordStrength('Weak password');
+      return false;
+    }
+    setPasswordStrength('Strong ✓ '); 
+    return true;
+  };
+  const handleChange = (field: string, value: string) => {
+    setFormData(prev => ({ ...prev, [field]: value }));
+    if (field === 'password' && !isLogin) validatePassword(value);
+  };
+  // Form submit
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError(''); setLoading(true);
+    try {
+      if (isLogin) {
+        const result = await login(formData.email, formData.password);
+        if (result.success) navigate('/dashboard'); else setError(result.error);
+      } else {
+        if (!validatePassword(formData.password)) { setLoading(false); return; }
+        const result = await register(formData);
+       
+--- PAGE 57 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 35
+ 
+ 
+ if (result.success) navigate('/dashboard'); else setError(result.error);
+ }
+ } catch { setError('Unexpected error'); } finally { setLoading(false); }
+ };
+const userTypes = [
+ { value: 'Patient', icon: User }, 
+ { value: 'Athlete', icon: UserCheck }, 
+ { value: 'Doctor', icon: Heart }
+ ];
+ return (
+ <div className="login-container">
+ <div className="header">
+ <Heart /><Activity />
+ <h1>Healytics</h1>
+ <p>AI-Powered Recovery & Wellness Platform</p>
+ </div>
+      <div className="form-card">
+        <div className="toggle-buttons">
+          <button onClick={() => setIsLogin(true)}>Sign In</button>
+          <button onClick={() => setIsLogin(false)}>Create Account</button>
+        </div>
+        <form onSubmit={handleSubmit}>
+          {!isLogin && (
+            <>
+              <input placeholder="Full Name" value={formData.name} onChange={e =>
+handleChange('name', e.target.value)} />
+              <input placeholder="Age" type="number" value={formData.age} onChange={e =>
+handleChange('age', e.target.value)} />
+              <select value={formData.userType} onChange={e => handleChange('userType',
+e.target.value)}>
+                {userTypes.map(u => <option key={u.value} value={u.value}>{u.value}</option>)}
+              </select>
+              <input placeholder="Phone" value={formData.phone} onChange={e => handleChange('phone',
+e.target.value)} />
+              <input placeholder="Emergency Contact" value={formData.emergencyContact} onChange={e
+=> handleChange('emergencyContact', e.target.value)} />
+              <input placeholder="Primary Injury" value={formData.injuryType} onChange={e =>
+handleChange('injuryType', e.target.value)} />
+              <input placeholder="Recovery Goals" value={formData.goals} onChange={e =>
+handleChange('goals', e.target.value)} />
+              <textarea placeholder="Medical History" value={formData.medicalHistory} onChange={e =>
+handleChange('medicalHistory', e.target.value)} />
+            </>
+          )}
+--- PAGE 58 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 36
+          <input type="email" placeholder="Email" value={formData.email} onChange={e
+=> handleChange('email', e.target.value)} />
+          <div className="password-field">
+            <input type={showPassword ? 'text' : 'password'} placeholder="Password" value=
+{formData.password} onChange={e => handleChange('password', e.target.value)} />
+            <button type="button" onClick={() => setShowPassword(!showPassword)}>
+{showPassword ? <EyeOff /> : <Eye />}</button>
+          </div>
+          {passwordStrength && <p>{passwordStrength}</p>}
+          {error && <p className="error"><AlertCircle /> {error}</p>}
+          <button type="submit" disabled={loading}>
+            {loading ? 'Please wait...' : isLogin ? 'Sign In' : 'Register'}
+          </button>
+        </form>
+      </div>
+    </div>
+  );
+};
+export default Login;
+• Register.tsx
+import React, { useState, useEffect } from 'react';
+import { useAuth } from '../contexts/AuthContext';
+import { useNavigate } from 'react-router-dom';
+import { Eye, EyeOff, Heart, Activity, User, UserCheck, AlertCircle, Shield, Wifi, WifiOff, CheckCircle, Lock,
+Mail } from 'lucide-react';
+const EnhancedLogin: React.FC = () => {
+  const [isLogin, setIsLogin] = useState(true);
+  const [formData, setFormData] = useState({
+    email: '', password: '', confirmPassword: '', name: '', userType: 'Patient' as 'Patient'|'Athlete'|'Doctor',
+    age: '', gender: '', phone: '', emergencyContact: '', injuryType: '', goals: '', medicalHistory: '',
+    acceptTerms: false, subscribeNewsletter: false, rememberMe: false
+  });
+  const [showPassword, setShowPassword] = useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+  const [error, setError] = useState('');
+  const [success, setSuccess] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [passwordStrength, setPasswordStrength] = useState<{isValid:boolean;errors:string[]}>({isValid:false,
+errors:[]});
+  const [isOnline, setIsOnline] = useState(navigator.onLine);
+--- PAGE 59 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 37
+  const { login, register } = useAuth();
+  const navigate = useNavigate();
+  useEffect(() => {
+    const onStatus = () => setIsOnline(navigator.onLine);
+    window.addEventListener('online', onStatus);
+    window.addEventListener('offline', onStatus);
+    return () => { window.removeEventListener('online', onStatus); window.removeEventListener('offline',
+onStatus); };
+  }, []);
+  const validatePassword = (pwd: string) => {
+    const errors = [];
+    if (pwd.length < 8) errors.push('Min 8 chars');
+    if (!/[a-z]/.test(pwd)) errors.push('Lowercase');
+    if (!/[A-Z]/.test(pwd)) errors.push('Uppercase');
+    if (!/\d/.test(pwd)) errors.push('Number');
+    if (!/[!@#$%^&*]/.test(pwd)) errors.push('Special char');
+    setPasswordStrength({isValid: errors.length===0, errors});
+  };
+  const handleChange = (field:string, value:string|boolean) => {
+    setFormData(prev => ({...prev, [field]:value}));
+    if(field==='password' && !isLogin) validatePassword(value as string);
+    if(error) setError('');
+  };
+Part 2 — Form submission and user type options
+tsx
+Copy code
+  const handleSubmit = async (e:React.FormEvent) => {
+    e.preventDefault();
+    if(!isOnline){ setError('Offline'); return; }
+    setError(''); setSuccess(''); setLoading(true);
+    try{
+      if(isLogin){
+        const res = await login(formData.email, formData.password, formData.rememberMe);
+        if(res.success){ setSuccess('Login success'); navigate('/dashboard'); }
+        else setError(res.error||'Login failed');
+      } else {
+        if(!formData.acceptTerms){ setError('Accept terms'); return; }
+        if(formData.password!==formData.confirmPassword){ setError('Passwords do not match'); return; }
+        if(!passwordStrength.isValid){ setError('Weak password'); return; }
+        const res = await register(formData);
+        if(res.success){ setSuccess('Registered'); navigate('/dashboard'); }
+        else setError(res.error||'Registration failed');
+      }
+   
+--- PAGE 60 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 38
+}catch{ setError('Unexpected error'); }
+    finally{ setLoading(false); }
+  };
+  const userTypeOptions = [
+    {value:'Patient', icon:User},
+    {value:'Athlete', icon:UserCheck},
+    {value:'Doctor', icon:Heart}
+  ];
+ return (
+    <div className="min-h-screen bg-slate-900 flex items-center justify-center p-4">
+      <div className="max-w-xl w-full space-y-6 text-white">
+        <div className="text-center">
+          <Heart className="inline h-8 w-8 text-blue-400"/><Activity className="inline h-4 w-
+4 text-green-400"/>
+          <h1 className="text-3xl font-bold">Healytics</h1>
+          <p className="text-slate-400">AI-Powered Recovery & Wellness</p>
+          <div className={`inline-flex items-center px-3 py-1 mt-2 rounded-full text-xs
+${isOnline?'bg-green-900/20':'bg-red-900/20'}`}>
+            {isOnline?<Wifi size={12}/>:<WifiOff size={12}/>}<span>
+{isOnline?'Connected':'Offline'}</span>
+          </div>
+        </div>
+        <div className="bg-slate-800/50 p-6 rounded-2xl shadow-lg border border-slate-700">
+          <div className="flex mb-4 bg-slate-700/50 rounded-lg">
+            <button onClick={()=>setIsLogin(true)} className={`flex-1 py-2 ${isLogin?'bg-blue-
+600':'text-slate-400'}`}>Sign In</button>
+            <button onClick={()=>setIsLogin(false)} className={`flex-1 py-2 ${!isLogin?'bg-
+blue-600':'text-slate-400'}`}>Create Account</button>
+          </div>
+          <form onSubmit={handleSubmit} className="space-y-4">
+            {!isLogin && (
+              <>
+                <input placeholder="Full Name" value={formData.name} onChange=
+{e=>handleChange('name', e.target.value)} className="w-full p-3 rounded bg-slate-700"/>
+                <div className="grid grid-cols-2 gap-2">
+                  <input type="number" placeholder="Age" value={formData.age} onChange=
+{e=>handleChange('age', e.target.value)} className="p-3 rounded bg-slate-700"/>
+                  <select value={formData.userType} onChange={e=>handleChange('userType',
+e.target.value)} className="p-3 rounded bg-slate-700">
+                    {userTypeOptions.map(u=><option key={u.value}>{u.value}</option>)}
+                  </select>
+               
+--- PAGE 61 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 39
+ </div>
+ <input placeholder="Phone" value={formData.phone} onChange=
+{e=>handleChange('phone', e.target.value)} className="w-full p-3 rounded bg-slate-
+700"/>
+ <input placeholder="Emergency Contact" value={formData.emergencyContact}
+onChange={e=>handleChange('emergencyContact', e.target.value)} className="w-full
+p-3 rounded bg-slate-700"/>
+ <input placeholder="Primary Injury" value={formData.injuryType} onChange=
+{e=>handleChange('injuryType', e.target.value)} className="w-full p-3 rounded bg-
+slate-700"/>
+ <input placeholder="Goals" value={formData.goals} onChange=
+{e=>handleChange('goals', e.target.value)} className="w-full p-3 rounded bg-slate-
+700"/>
+ <textarea placeholder="Medical History" value={formData.medicalHistory}
+onChange={e=>handleChange('medicalHistory', e.target.value)} className="w-full p-3
+rounded bg-slate-700"/>
+ <label className="flex items-center space-x-2"><input type="checkbox" checked=
+{formData.acceptTerms} onChange={e=>handleChange('acceptTerms',
+e.target.checked)}/> Accept Terms *</label>
+ <label className="flex items-center space-x-2"><input type="checkbox" checked=
+{formData.subscribeNewsletter} onChange={e=>handleChange('subscribeNewsletter',
+e.target.checked)}/> Subscribe</label>
+ </>
+ )}
+<input type="email" placeholder="Email" value={formData.email} onChange=
+{e=>handleChange('email', e.target.value)} className="w-full p-3 rounded bg-slate-
+700"/>
+            <div className="relative">
+              <input type={showPassword?'text':'password'} placeholder="Password" value=
+{formData.password} onChange={e=>handleChange('password', e.target.value)}
+className="w-full p-3 rounded bg-slate-700"/>
+              <button type="button" onClick={()=>setShowPassword(!showPassword)}
+className="absolute right-2 top-1/2 transform -translate-y-1/2">{showPassword?
+<EyeOff/>:<Eye/>}</button>
+            </div>
+            {!isLogin && <input type={showConfirmPassword?'text':'password'}
+placeholder="Confirm Password" value={formData.confirmPassword} onChange=
+{e=>handleChange('confirmPassword', e.target.value)} className="w-full p-3 rounded
+bg-slate-700"/>}
+            {error && <div className="text-red-400 flex items-center space-x-1">
+<AlertCircle size={16}/><span>{error}</span></div>}
+            {success && <div className="text-green-400 flex items-center space-x-1">
+<CheckCircle size={16}/><span>{success}</span></div>}
+            
+--- PAGE 62 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 40
+<button type="submit" disabled={loading||!isOnline} className="w-full bg-blue-600 p-3
+rounded">{loading?'Please wait':isLogin?'Sign In':'Create Account'}</button>
+ </form>
+ </div>
+ </div>
+ </div>
+ );
+};
+export default EnhancedLogin;
+Dashboard.tsx
+import React, { useState } from 'react';
+import { useAuth } from '../contexts/AuthContext';
+import { Activity, Heart, Play, MessageCircle, MessageSquare, Bot, User, Shield } from 'lucide-
+react';
+import DashboardContent from './DashboardContent';
+const Dashboard: React.FC = () => {
+  const { user } = useAuth();
+  const [activeTab, setActiveTab] = useState('overview');
+  const navigationItems = [
+    { id: 'overview', label: 'Overview', icon: Activity },
+    { id: 'exercises', label: 'Exercises', icon: Play },
+    { id: 'emotion', label: 'Mood Check', icon: Heart },
+    { id: 'chat', label: 'Live Chat', icon: MessageCircle },
+    { id: 'forum', label: 'Forum', icon: MessageSquare },
+    { id: 'ai-bot', label: 'AI Coach', icon: Bot },
+    { id: 'profile', label: 'Profile', icon: User },
+    ...(user?.isAdmin ? [{ id: 'admin', label: 'Admin', icon: Shield }] : []),
+  ];
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900
+overflow-x-hidden">
+      <div className="flex flex-col lg:flex-row">
+        {/* Sidebar */}
+        <div className="w-full lg:w-64 bg-slate-800/50 border-b lg:border-r lg:border-b-0 border-
+slate-700 lg:min-h-screen lg:fixed lg:left-0 lg:top-0">
+          <div className="p-6">
+            <div className="flex items-center space-x-2 mb-8">
+              <Heart className="h-6 w-6 text-blue-400" />
+              <h1 className="text-lg font-bold text-white">Healytics</h1>
+            </div>
+            
+--- PAGE 63 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 41
+<nav className="space-y-2">
+              {navigationItems.map((item) => (
+                <button
+                  key={item.id}
+                  onClick={() => setActiveTab(item.id)}
+                  className={`w-full flex items-center px-4 py-2 rounded-lg transition-all ${
+                    activeTab === item.id
+                      ? 'bg-blue-600 text-white'
+                      : 'text-slate-300 hover:bg-slate-700'
+                  }`}
+                >
+                  <item.icon className="h-5 w-5 mr-2" />
+                  {item.label}
+                </button>
+              ))}
+            </nav>
+          </div>
+        </div>
+        {/* Main Content */}
+        <div className="flex-1 lg:ml-64 p-6">
+          <DashboardContent activeTab={activeTab} />
+        </div>
+      </div>
+    </div>
+  );
+};
+export default Dashboard;
+DashboardContent.tsx
+import React from 'react';
+import { useAuth } from '../contexts/AuthContext';
+import ExerciseLibrary from './ExerciseLibrary';
+import EmotionTracker from './EmotionTracker';
+import CommunityChat from './CommunityChat';
+import CommunityForum from './CommunityForum';
+import AIMotivationBot from './AIMotivationBot';
+import AdminPanel from './AdminPanel';
+import OverviewTab from './OverviewTab';
+import ProfileTab from './ProfileTab';
+interface Props {
+  activeTab: string;
+}
+--- PAGE 64 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 42
+const DashboardContent: React.FC<Props> = ({ activeTab }) => {
+  const { user } = useAuth();
+  switch (activeTab) {
+    case 'overview':
+      return <OverviewTab />;
+    case 'exercises':
+      return <ExerciseLibrary />;
+    case 'emotion':
+      return <EmotionTracker />;
+    case 'chat':
+      return <CommunityChat />;
+    case 'forum':
+      return <CommunityForum />;
+    case 'ai-bot':
+      return <AIMotivationBot />;
+    case 'profile':
+      return <ProfileTab />;
+    case 'admin':
+      return user?.isAdmin ? <AdminPanel /> : <p className="text-slate-400">Access denied</p>;
+    default:
+      return <p className="text-slate-400">Select a tab</p>;
+  }
+};
+export default DashboardContent;
+ExerciseLibrary.tsx
+import React, { useState } from 'react';
+import { useAuth } from '../contexts/AuthContext';
+import { Play, Clock, BarChart3, CheckCircle, ExternalLink } from 'lucide-react';
+const exercises = [
+  {
+    id: 'knee-basic-1',
+    title: 'Knee Strengthening Basics',
+    duration: '12 min',
+    difficulty: 'Beginner',
+    injuryType: ['ACL Tear', 'MCL Tear', 'Meniscus Tear', 'Patellar Tendonitis'],
+    videoUrl: 'https://www.youtube.com/watch?v=4BOTvaRaDjI',
+    description: 'Basic knee strengthening exercises for early recovery phase',
+    benefits: ['Improves stability', 'Reduces pain', 'Builds strength']
+  },
+id: 'shoulder-mobility-1',
+    title: 'Shoulder Mobility & Flexibility',
+    duration: '15 min',
+    difficulty: 'Beginner',
+--- PAGE 65 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 43
+    injuryType: ['Rotator Cuff Tear', 'Shoulder Impingement', 'Frozen Shoulder'],
+    videoUrl: 'https://www.youtube.com/watch?v=qVAOOXIDCXE',
+    description: 'Gentle shoulder mobility to restore range of motion',
+    benefits: ['Increases flexibility', 'Reduces stiffness', 'Improves circulation']
+  },
+  {
+    id: 'back-pain-relief-1',
+    title: 'Lower Back Pain Relief',
+    duration: '18 min',
+    difficulty: 'Beginner',
+    injuryType: ['Lower Back Pain', 'Herniated Disc', 'Muscle Strain'],
+    videoUrl: 'https://www.youtube.com/watch?v=DWmGArQBtFI',
+    description: 'Effective exercises for lower back pain relief',
+    benefits: ['Relieves tension', 'Strengthens core', 'Improves posture']
+  },
+  {
+    id: 'ankle-rehab-1',
+    title: 'Ankle Rehabilitation Program',
+    duration: '14 min',
+    difficulty: 'Intermediate',
+    injuryType: ['Ankle Sprain', 'Achilles Tendonitis'],
+    videoUrl: 'https://www.youtube.com/watch?v=WODMzWaQhQs',
+    description: 'Comprehensive ankle rehab for improved stability',
+    benefits: ['Restores balance', 'Prevents re-injury', 'Builds strength']
+  }
+];
+const difficultyColors: Record<string, string> = {
+  Beginner: 'text-green-400 bg-green-900/20 border-green-500/50',
+  Intermediate: 'text-yellow-400 bg-yellow-900/20 border-yellow-500/50',
+  Advanced: 'text-red-400 bg-red-900/20 border-red-500/50'
+};
+const ExerciseLibrary: React.FC = () => {
+  const { user, completeExercise } = useAuth();
+  const [difficulty, setDifficulty] = useState('All');
+  const [injury, setInjury] = useState('All');
+  const userInjury = user?.profile?.injuryType || '';
+  const completed = user?.profile?.completedExercises || [];
+  const filtered = exercises.filter(ex =>
+    (difficulty === 'All' || ex.difficulty === difficulty) &&
+    (injury === 'All' || ex.injuryType.includes(injury) || ex.injuryType.includes(userInjury))
+  );
+--- PAGE 66 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 44
+return (
+    <div className="space-y-6">
+      {/* Header */}
+      <div className="flex flex-col sm:flex-row gap-4 justify-between">
+        <div>
+          <h2 className="text-2xl font-bold text-white">Exercise Library</h2>
+          <p className="text-slate-400">
+            {userInjury ? `Recommended for ${userInjury}` : 'Choose by injury type'}
+          </p>
+        </div>
+        <div className="flex gap-3">
+          <select value={difficulty} onChange={e => setDifficulty(e.target.value)} className="px-3
+py-2 bg-slate-700 rounded">
+            <option>All</option><option>Beginner</option><option>Intermediate</option>
+<option>Advanced</option>
+          </select>
+          <select value={injury} onChange={e => setInjury(e.target.value)} className="px-3 py-2 bg-
+slate-700 rounded">
+            <option>All</option><option>ACL Tear</option><option>Rotator Cuff Tear</option>
+            <option>Lower Back Pain</option><option>Ankle Sprain</option><option>Plantar
+Fasciitis</option>
+          </select>
+        </div>
+      </div>
+      {/* Exercise Cards */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {filtered.map(ex => {
+          const done = completed.includes(ex.id);
+          return (
+            <div key={ex.id} className="bg-slate-800 rounded-lg border border-slate-700 overflow-
+hidden">
+              <div className="relative">
+                <div className="aspect-video flex items-center justify-center bg-gradient-to-br from-blue-
+900/20 to-purple-900/20">
+                  <Play className="w-12 h-12 text-white/80" />
+                </div>
+                {done && <CheckCircle className="absolute top-3 right-3 w-5 h-5 text-green-500" />}
+              </div>
+              <div className="p-4">
+                <h3 className="text-lg font-semibold text-white">{ex.title}</h3>
+                <p className="text-slate-400 text-sm mb-3">{ex.description}</p>
+--- PAGE 67 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 45
+ 
+ <div className="flex items-center gap-3 text-sm mb-3">
+                  <Clock size={16} /> <span>{ex.duration}</span>
+                  <span className={`px-2 py-1 text-xs border rounded-full
+${difficultyColors[ex.difficulty]}`}>
+                    {ex.difficulty}
+                  </span>
+                </div>
+                <div className="flex flex-wrap gap-1 mb-3">
+                  {ex.benefits.map((b, i) => (
+                    <span key={i} className="text-xs bg-blue-900/20 text-blue-300 px-2 py-1
+rounded">{b}</span>
+                  ))}
+                </div>
+                <div className="flex gap-2">
+                  <a href={ex.videoUrl} target="_blank" rel="noreferrer" className="flex-1 flex
+items-center justify-center gap-2 bg-blue-600 text-white px-3 py-2 rounded">
+                    <ExternalLink size={16} /> Watch
+                  </a>
+                  {!done && (
+                    <button onClick={() => completeExercise(ex.id)} className="px-3 py-2 bg-
+green-600 text-white rounded flex items-center">
+                      <CheckCircle size={16} /> Complete
+                    </button>
+                  )}
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      {/* Empty State */}
+      {!filtered.length && (
+        <div className="text-center py-12 text-slate-400">
+          <BarChart3 className="w-12 h-12 mx-auto mb-4" />
+          <p>No exercises found for your criteria.</p>
+        </div>
+      )}
+    </div>
+  );
+};
+export default ExerciseLibrary;
+--- PAGE 68 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 45
+EmotionCheck.tsx
+import React, { useState, useEffect } from "react";
+interface MoodEntry {
+  mood: string;
+  note: string;
+  time: string;
+}
+const EmotionCheck: React.FC = () => {
+  const [mood, setMood] = useState<string | null>(null);
+  const [note, setNote] = useState("");
+  const [history, setHistory] = useState<MoodEntry[]>([]);
+  useEffect(() => {
+    const saved = localStorage.getItem("moodHistory");
+    if (saved) setHistory(JSON.parse(saved));
+  }, []);
+  useEffect(() => {
+    localStorage.setItem("moodHistory", JSON.stringify(history));
+  }, [history]);
+  const saveMood = () => {
+    if (!mood) return;
+    const newEntry: MoodEntry = { mood, note, time: new Date().toLocaleString() };
+    setHistory([newEntry, ...history]);
+    setNote("");
+    setMood(null);
+  };
+  return (
+    <div className="p-6 bg-slate-800 rounded-xl shadow-lg text-white max-w-xl mx-auto">
+      <h2 className="text-2xl font-bold mb-4">Mood Check</h2>
+      <div className="flex space-x-3 mb-4">
+        <button onClick={() => setMood("Good")} className={`px-4 py-2 rounded-lg
+${mood==="Good"?"bg-green-700":"bg-green-600 hover:bg-green-700"}`}> 😊
+Good</button>
+        <button onClick={() => setMood("Okay")} className={`px-4 py-2 rounded-lg
+${mood==="Okay"?"bg-yellow-700":"bg-yellow-600 hover:bg-yellow-700"}`}> 😐
+Okay</button>
+        <button onClick={() => setMood("Bad")} className={`px-4 py-2 rounded-lg
+${mood==="Bad"?"bg-red-700":"bg-red-600 hover:bg-red-700"}`}>😞 Bad</button>
+      </div>
+--- PAGE 69 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 46
+      {mood && (
+        <div className="mb-4">
+          <p className="mb-2">You selected: <span className="font-semibold">
+{mood}</span></p>
+          <textarea value={note} onChange={(e) => setNote(e.target.value)}
+placeholder="Write something..." className="w-full p-2 rounded bg-slate-700 text-
+white" />
+          <button onClick={saveMood} className="mt-3 bg-blue-600 hover:bg-blue-700
+px-4 py-2 rounded-lg">Save Mood</button>
+        </div>
+      )}
+      <div className="mt-6">
+        <h3 className="text-xl font-semibold mb-2">Mood History</h3>
+        {history.length === 0 ? (
+          <p className="text-slate-400">No moods recorded yet.</p>
+        ) : (
+          <ul className="space-y-2 max-h-60 overflow-y-auto">
+            {history.map((entry, idx) => (
+              <li key={idx} className="p-3 bg-slate-700 rounded-lg flex flex-col">
+                <span><strong>{entry.mood}</strong> - {entry.note || "No note"}</span>
+                <span className="text-xs text-slate-400">{entry.time}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+  );
+};
+export default EmotionCheck;
+import React, { useState, useEffect, useRef } from "react";
+import { useAuth } from "../contexts/AuthContext";
+import { Send, MessageCircle, Users } from "lucide-react";
+const CommunityChat: React.FC = () => {
+  const { user, addCommunityMessage, getCommunityMessages } = useAuth();
+  const [message, setMessage] = useState("");
+  const [messages, setMessages] = useState(getCommunityMessages());
+  const [isLoading, setIsLoading] = useState(false);
+  const messagesEndRef = useRef<HTMLDivElement>(null);
+CommunityChat.tsx
+--- PAGE 70 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 47
+ useEffect(() => {
+    const interval = setInterval(() => setMessages(getCommunityMessages()), 1000);
+    return () => clearInterval(interval);
+  }, [getCommunityMessages]);
+  useEffect(() => messagesEndRef.current?.scrollIntoView({ behavior: "smooth" }), [messages]);
+  const sendMessage = async () => {
+    if (!message.trim() || !user) return;
+    setIsLoading(true);
+    const text = message;
+    setMessage("");
+    try {
+      await addCommunityMessage(text);
+    } catch {
+      setMessage(text);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+  return (
+    <div className="space-y-6">
+      <div className="flex items-center justify-between">
+        <h2 className="text-2xl font-bold text-white flex items-center">
+          <MessageCircle className="w-6 h-6 mr-2 text-blue-400" /> Community Chat
+        </h2>
+        <div className="flex items-center text-slate-400">
+          <Users className="w-4 h-4 mr-1" /> <span className="text-sm">Live Chat</span>
+        </div>
+      </div>
+      <div className="bg-slate-800/50 rounded-xl border border-slate-700 h-96 flex flex-col">
+        <div className="flex-1 p-4 overflow-y-auto space-y-4">
+          {messages.length === 0 ? (
+            <div className="text-center py-8 text-slate-400">
+              <MessageCircle className="w-12 h-12 mx-auto mb-4" />
+              <p>Welcome to the community chat!</p>
+              <p className="text-slate-500 text-sm">Be the first to start!</p>
+            </div>
+          ) : (
+            messages.map((msg) => (
+              <div key={msg.id} className="flex items-start space-x-3">
+                <img
+                  src={msg.authorPicture || "https://picsum.photos/50"}
+                  alt={msg.author}
+                  className="w-8 h-8 rounded-full"/>
+           
+--- PAGE 71 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 48
+<div className="flex-1">
+                  <div className="flex items-center space-x-2 text-sm mb-1">
+                    <span className="text-white font-medium">{msg.author}</span>
+                    <span className="text-slate-400">{msg.timestamp}</span>
+                  </div>
+                  <p className="text-slate-300 text-sm break-words">{msg.message}</p>
+                </div>
+              </div>
+            ))
+          )}
+          <div ref={messagesEndRef} />
+        </div>
+        <div className="p-4 border-t border-slate-700 flex space-x-3">
+          <img
+            src={user?.profilePicture || "https://picsum.photos/50"}
+            alt={user?.name}
+            className="w-8 h-8 rounded-full"
+          />
+          <input
+            type="text"
+            value={message}
+            onChange={(e) => setMessage(e.target.value)}
+            onKeyDown={(e) => e.key === "Enter" && !e.shiftKey && sendMessage()}
+            placeholder="Type your message..."
+            disabled={isLoading}
+            className="flex-1 px-4 py-2 bg-slate-700/50 border border-slate-600 rounded-lg text-white"
+          />
+          <button
+            onClick={sendMessage}
+            disabled={!message.trim() || isLoading}
+            className="bg-blue-600 hover:bg-blue-700 disabled:bg-slate-600 text-white p-2 rounded-lg"
+          >
+            <Send className="w-5 h-5" />
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+export default CommunityChat;
+--- PAGE 72 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 49
+? 
+import React, { useState, useEffect } from "react";
+import { useAuth } from "../contexts/AuthContext";
+import { MessageSquare, Heart, Reply, Plus, Search, User } from "lucide-react";
+import { ForumPost } from "../lib/supabase";
+const CommunityForum: React.FC = () => {
+  const { user, addForumPost, getForumPosts, likeForumPost, addForumReply, likeForumReply }
+= useAuth();
+  const [posts, setPosts] = useState<ForumPost[]>([]);
+  const [showForm, setShowForm] = useState(false);
+  const [newPost, setNewPost] = useState({ title: "", content: "", isAnonymous: false, tags: [] as
+string[] });
+  const [selected, setSelected] = useState<string | null>(null);
+  const [reply, setReply] = useState("");
+  const [filter, setFilter] = useState("All");
+  const [search, setSearch] = useState("");
+  const [sortBy, setSortBy] = useState<"recent" | "popular">("recent");
+  useEffect(() => {
+    const i = setInterval(() => setPosts(getForumPosts()), 2000);
+    setPosts(getForumPosts());
+    return () => clearInterval(i);
+  }, [getForumPosts]);
+  const availableTags = ["General", "Recovery", "Motivation", "Exercise", "Mental Health"];
+  const filtered = posts
+    .filter(p => (filter === "All" || p.tags.includes(filter)) &&
+      (p.title + p.content).toLowerCase().includes(search.toLowerCase()))
+    .sort((a, b) => sortBy === "popular" ? b.likes - a.likes : +new Date(b.timestamp) - +new
+Date(a.timestamp));
+  const createPost = async () => {
+    if (!newPost.title || !newPost.content || !user) return;
+    await addForumPost({
+      ...newPost,
+      author: newPost.isAnonymous ? "Anonymous" : user.name,
+      authorId: user.id,
+      authorPicture: newPost.isAnonymous ? "" : (user.profilePicture || ""),
+      injuryType: user.profile?.injuryType,
+      tags: newPost.tags.length ? newPost.tags : ["General"]
+    });
+CommunityForum.tsx
+--- PAGE 73 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 50
+    setNewPost({ title: "", content: "", isAnonymous: false, tags: [] });
+    setShowForm(false);
+  };
+  return (
+    <div className="space-y-6">
+      <div className="flex justify-between items-center">
+        <h2 className="text-2xl text-white flex items-center"><MessageSquare className="mr-2"
+/>Forum</h2>
+        <button onClick={() => setShowForm(true)} className="bg-purple-600 px-3 py-1 rounded text-white
+flex items-center">
+          <Plus className="w-4 h-4 mr-1" /> New
+        </button>
+      </div>
+      {/* Search + Filters */}
+      <div className="flex gap-2">
+        <div className="flex-1 relative">
+          <Search className="w-4 h-4 absolute left-2 top-1/2 -translate-y-1/2 text-slate-400" />
+          <input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search..."
+            className="w-full pl-8 px-2 py-1 bg-slate-700/50 rounded" />
+        </div>
+        <select value={filter} onChange={e => setFilter(e.target.value)} className="bg-slate-700/50 rounded
+px-2">
+          <option>All</option>{availableTags.map(t => <option key={t}>{t}</option>)}
+        </select>
+        <select value={sortBy} onChange={e => setSortBy(e.target.value as any)} className="bg-slate-700/50
+rounded px-2">
+          <option value="recent">Recent</option><option value="popular">Popular</option>
+        </select>
+      </div>
+      {/* Create Post Modal */}
+      {showForm && (
+        <div className="fixed inset-0 bg-black/60 flex items-center justify-center">
+          <div className="bg-slate-800 p-4 rounded w-full max-w-lg space-y-3">
+            <input placeholder="Title" value={newPost.title} onChange={e => setNewPost({ ...newPost, title:
+e.target.value })}
+              className="w-full px-2 py-1 bg-slate-700/50 rounded" />
+            <textarea placeholder="Content" value={newPost.content} onChange={e => setNewPost({
+...newPost, content: e.target.value })}
+              rows={4} className="w-full px-2 py-1 bg-slate-700/50 rounded" />
+            <div className="flex gap-2 flex-wrap">
+              {availableTags.map(tag => (
+                <button key={tag} onClick={() =>
+                  setNewPost(p => ({ ...p, tags: p.tags.includes(tag) ? p.tags.filter(t => t !== tag) : [...p.tags, tag] }))
+                } 
+--- PAGE 74 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 51
+ 
+className={`px-2 py-1 rounded text-sm ${newPost.tags.includes(tag) ? "bg-purple-600 text-
+white" : "bg-slate-700"}`}>
+                  {tag}
+                </button>
+              ))}
+            </div>
+            <label className="flex items-center gap-2 text-slate-300 text-sm">
+              <input type="checkbox" checked={newPost.isAnonymous} onChange={e =>
+setNewPost({ ...newPost, isAnonymous: e.target.checked })} />
+              Post Anonymously
+            </label>
+            <div className="flex justify-end gap-2">
+              <button onClick={() => setShowForm(false)} className="text-slate-
+400">Cancel</button>
+              <button onClick={createPost} className="bg-purple-600 text-white px-3 py-1
+rounded">Post</button>
+            </div>
+          </div>
+        </div>
+      )}
+      {/* Posts */}
+      <div className="space-y-4">
+        {filtered.length === 0 ? (
+          <p className="text-center text-slate-400 py-8">No posts yet</p>
+        ) : filtered.map(p => (
+          <div key={p.id} className="bg-slate-800/50 p-4 rounded">
+            <div className="flex items-center gap-2 mb-2">
+              {p.isAnonymous ? <User className="w-6 h-6 text-slate-400" /> :
+                <img src={p.authorPicture || "https://picsum.photos/40"} alt={p.author}
+className="w-8 h-8 rounded-full" />}
+              <div>
+                <h3 className="text-white">{p.title}</h3>
+                <span className="text-slate-400 text-xs">{p.author} • {new
+Date(p.timestamp).toLocaleDateString()}</span>
+              </div>
+            </div>
+            <p className="text-slate-300 mb-2">{p.content}</p>
+            <div className="flex gap-2 mb-2">{p.tags.map((t,i) => <span key={i}
+className="text-xs bg-purple-900/30 px-2 py-0.5 rounded">{t}</span>)}</div>
+            <div className="flex gap-4 text-slate-400">
+              <button onClick={() => user && likeForumPost(p.id, user.id)} className="flex items-
+center gap-1">
+                <Heart className="w-4 h-4" /> {p.likes}
+        
+--- PAGE 75 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 52
+</button>
+              <button onClick={() => setSelected(selected === p.id ? null : p.id)} className="flex
+items-center gap-1">
+                <Reply className="w-4 h-4" /> {p.replies.length}
+              </button>
+            </div>
+            {/* Replies */}
+            {selected === p.id && (
+              <div className="mt-3 space-y-2">
+                {p.replies.map(r => (
+                  <div key={r.id} className="flex gap-2 bg-slate-700/40 p-2 rounded">
+                    <img src={r.authorPicture || "https://picsum.photos/30"} alt={r.author}
+className="w-6 h-6 rounded-full" />
+                    <div className="flex-1">
+                      <div className="flex justify-between text-xs text-slate-400">
+                        <span>{r.author}</span><span>{new
+Date(r.timestamp).toLocaleDateString()}</span>
+                      </div>
+                      <p className="text-slate-300 text-sm">{r.content}</p>
+                      <button onClick={() => user && likeForumReply(p.id, r.id, user.id)}
+className="text-xs flex items-center gap-1 text-slate-400">
+                        <Heart className="w-3 h-3" /> {r.likes}
+                      </button>
+                    </div>
+                  </div>
+                ))}
+                <div className="flex gap-2">
+                  <input value={reply} onChange={e => setReply(e.target.value)}
+placeholder="Reply..."
+                    className="flex-1 px-2 py-1 bg-slate-700/50 rounded text-sm" />
+                  <button onClick={() => user && addForumReply(p.id, { content: reply, author:
+user.name, authorId: user.id, authorPicture: user.profilePicture || "" }) && setReply("")}
+                    disabled={!reply.trim()} className="bg-purple-600 text-white px-2 rounded text-
+sm">Send</button>
+                </div>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+export default CommunityForum;
+--- PAGE 76 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 53
+AIMotivationBot.tsx
+import React, { useState, useEffect, useRef } from "react";
+import { Bot, Send, Mic, MicOff, Volume2, VolumeX } from "lucide-react";
+import { useAuth } from "../contexts/AuthContext";
+const AIMotivationBot: React.FC = () => {
+  const { user, addChatMessage, getChatMessages } = useAuth();
+  const [msg, setMsg] = useState(""), [messages, setMessages] = useState<any[]>([]);
+  const [isLoading, setIsLoading] = useState(false), [isSpeaking, setIsSpeaking] = useState(false);
+  const [isRec, setIsRec] = useState(false), [voice, setVoice] = useState("");
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const i = setInterval(() => setMessages(getChatMessages()), 1000);
+    return () => clearInterval(i);
+  }, [getChatMessages]);
+  useEffect(() => ref.current?.scrollIntoView({ behavior: "smooth" }), [messages]);
+  const botReply = (txt: string, v?: string) => {
+    const m = txt.toLowerCase();
+    if (v?.includes("happy")) return "🌟 Love your joy!";
+    if (m.includes("pain")) return "💙 Pain is temporary, strength is forever.";
+    if (m.includes("tired")) return "🌙 Rest is part of recovery.";
+    const res = [
+      "💪 You're strong!", "🌈 Keep going!", "🎯 Progress takes time."
+    ];
+    return res[Math.floor(Math.random() * res.length)];
+  };
+  const send = async () => {
+    if (!msg.trim() || !user) return;
+    setIsLoading(true); const u = msg; setMsg("");
+    await addChatMessage(u, true);
+    setTimeout(async () => {
+      const r = botReply(u, voice); setVoice("");
+      await addChatMessage(r, false);
+      if ("speechSynthesis" in window) {
+        setIsSpeaking(true);
+        const ut = new SpeechSynthesisUtterance(r);
+        ut.onend = () => setIsSpeaking(false); speechSynthesis.speak(ut);
+      }
+      setIsLoading(false);
+    }, 800);
+  };
+--- PAGE 77 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 54
+const rec = async () => {
+    if (isRec) { setIsRec(false); setVoice("happy"); return; }
+    setIsRec(true); setTimeout(() => { setIsRec(false); setVoice("tired"); }, 3000);
+  };
+  return (
+    <div className="space-y-4">
+      <h2 className="text-xl text-white flex items-center"><Bot className="mr-2" />AI Coach</h2>
+      <div className="h-80 bg-slate-800 rounded-lg p-3 overflow-y-auto space-y-2">
+        {messages.map((m, i) => (
+          <div key={i} className={`flex ${m.isUser ? "justify-end" : ""}`}>
+            <div className={`p-2 rounded-lg max-w-xs ${m.isUser ? "bg-blue-600 text-white" : "bg-slate-700
+text-slate-100"}`}>{m.message}</div>
+          </div>
+        ))}
+        {isLoading && <p className="text-slate-400">Bot typing...</p>}
+        <div ref={ref} />
+      </div>
+      {voice && <p className="text-blue-400 text-sm">Voice: {voice}</p>}
+      <div className="flex space-x-2">
+        <input className="flex-1 p-2 bg-slate-700 rounded text-white" 
+          value={msg} onChange={e => setMsg(e.target.value)} 
+          onKeyDown={e => e.key==="Enter" && send()} 
+          placeholder="Type or record..." disabled={isLoading||isRec}/>
+        <button onClick={rec} className="p-2 bg-slate-700 rounded">{isRec?<MicOff/>:<Mic/>}
+</button>
+        <button onClick={send} disabled={!msg.trim()||isLoading} className="p-2 bg-green-600
+rounded"><Send/></button>
+        <button onClick={() => {speechSynthesis.cancel();setIsSpeaking(false)}} 
+          className="p-2 bg-slate-700 rounded">{isSpeaking?<VolumeX/>:<Volume2/>}</button>
+      </div>
+    </div>
+  );
+};
+export default AIMotivationBot;
+AdminPane.tsx
+import React, { useState, useEffect } from "react";
+import { useAuth } from "../contexts/AuthContext";
+import { Shield, Users, Trash2, Edit, Search, Crown } from
+"lucide-react";
+import { User } from "../lib/supabase";
+--- PAGE 78 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 55
+const AdminPanel: React.FC = () => {
+  const { user, getAllUsers, deleteUser, updateUserAsAdmin } = useAuth();
+  const [users, setUsers] = useState<User[]>([]);
+  const [search, setSearch] = useState(""), [filter, setFilter] = useState("All");
+  const [editUser, setEditUser] = useState<User | null>(null);
+  const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
+  useEffect(() => {
+    const i = setInterval(() => setUsers(getAllUsers()), 2000);
+    setUsers(getAllUsers()); return () => clearInterval(i);
+  }, [getAllUsers]);
+  if (!user?.isAdmin) return (
+    <div className="text-center py-12">
+      <Shield className="w-12 h-12 text-slate-400 mx-auto mb-4" />
+      <p className="text-slate-400">Admin access only</p>
+    </div>
+  );
+  const filtered = users.filter(u =>
+    (search==="" || u.name.toLowerCase().includes(search.toLowerCase()) ||
+u.email.toLowerCase().includes(search.toLowerCase())) &&
+    (filter==="All" || u.userType===filter)
+  );
+  const toggleAdmin = async (u: User) => {
+    if (u.id===user.id) return alert("Can't modify yourself!");
+    await updateUserAsAdmin(u.id, { isAdmin: !u.isAdmin });
+  };
+  return (
+    <div className="space-y-6">
+      <h2 className="text-2xl text-white flex items-center"><Shield className="mr-2 text-red-
+400" />Admin Panel</h2>
+      {/* Stats */}
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        {["All","Patient","Athlete","Doctor"].map(t=>
+          <div key={t} className="bg-slate-800/50 p-4 rounded-xl text-center">
+            <Users className="mx-auto mb-2 text-sky-400" /><p>{t}</p>
+            <p className="text-2xl font-bold">{t==="All"?
+users.length:users.filter(u=>u.userType===t).length}</p>
+          </div>)}
+--- PAGE 79 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 56
+      {/* Search + Filter */}
+      <div className="flex gap-2">
+        <div className="flex items-center bg-slate-800 rounded-xl px-3 flex-1">
+          <Search className="w-5 h-5 text-slate-400" />
+          <input className="bg-transparent px-2 flex-1" placeholder="Search..." value=
+{search} onChange={e=>setSearch(e.target.value)} />
+        </div>
+        <select value={filter} onChange={e=>setFilter(e.target.value)} className="bg-slate-
+800 rounded-xl px-3">
+          <option>All</option><option>Patient</option><option>Athlete</option>
+<option>Doctor</option>
+        </select>
+      </div>
+      {/* Users */}
+      <div className="overflow-x-auto bg-slate-800/50 rounded-xl">
+        <table className="w-full text-sm">
+          <thead><tr className="text-slate-400"><th>Name</th><th>Email</th>
+<th>Type</th><th>Progress</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            {filtered.map(u=>(
+              <tr key={u.id} className="border-t border-slate-700">
+                <td>{u.name}</td><td>{u.email}</td><td>{u.userType}</td>
+                <td><div className="bg-slate-700 h-2 rounded"><div className="bg-sky-400 h-
+2 rounded" style={{width:`${u.progress||0}%`}} /></div></td>
+                <td><span className={`px-2 py-1 rounded ${u.isAdmin?"bg-red-400/20 text-red-
+400":"bg-slate-600 text-slate-300"}`}>{u.isAdmin?"Admin":"User"}</span></td>
+                <td className="flex gap-2">
+                  <button onClick={()=>setEditUser(u)}><Edit className="w-4 h-4 text-green-
+400" /></button>
+                  <button onClick={()=>setConfirmDelete(u.id)}><Trash2 className="w-4 h-4
+text-red-400" /></button>
+                  <button onClick={()=>toggleAdmin(u)}><Crown className={`w-4 h-4
+${u.isAdmin?"text-yellow-400":"text-slate-400"}`} /></button>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+};
+export default AdminPanel;
+--- PAGE 80 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 57
+firebase-messaging-sw.js code.
+importScripts("https://www.gstatic.com/firebasejs/9.0.0/firebase-app-compat.js");
+importScripts("https://www.gstatic.com/firebasejs/9.0.0/firebase-messaging-compat.js");
+// Firebase Config
+firebase.initializeApp({
+  apiKey: "AIzaSyDuFVIKEArHgSJG-x2kZAsy2x6QP2HWCxc",
+  authDomain: "healytics-70ecc.firebaseapp.com",
+  projectId: "healytics-70ecc",
+  storageBucket: "healytics-70ecc.firebasestorage.app",
+  messagingSenderId: "586587924424",
+  appId: "1:586587924424:web:8e77ac24098893bd10c2fd",
+  measurementId: "G-KXY1N3G6V2"
+});
+// Messaging
+const messaging = firebase.messaging();
+// Background Notifications
+messaging.onBackgroundMessage((payload) => {
+  const { title, body } = payload.notification;
+  self.registration.showNotification(title, {
+    body,
+    icon: "/healytics-icon.png",
+    badge: "/healytics-icon.png",
+    vibrate: [200, 100, 200],
+    tag: "healytics-notification",
+    requireInteraction: true,
+    data: payload.data,
+  });
+});
+// Notification Click
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  event.waitUntil(
+    clients.matchAll({ type: "window" }).then((clientList) => {
+      for (const client of clientList) {
+        if (client.url === "/" && "focus" in client) return client.focus();
+      }
+      if (clients.openWindow) return clients.openWindow("/");
+    })
+  );
+});
+--- PAGE 81 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 58
+firebase.ts
+import { initializeApp } from "firebase/app";
+import { getFirestore } from "firebase/firestore";
+import { getAuth } from "firebase/auth";
+import { getAnalytics } from "firebase/analytics";
+import { getMessaging, getToken, onMessage } from "firebase/messaging";
+const firebaseConfig = {
+  apiKey: "AIzaSyDuFVIKEArHgSJG-x2kZAsy2x6QP2HWCxc",
+  authDomain: "healytics-70ecc.firebaseapp.com",
+  projectId: "healytics-70ecc",
+  storageBucket: "healytics-70ecc.firebasestorage.app",
+  messagingSenderId: "586587924424",
+  appId: "1:586587924424:web:8e77ac24098893bd10c2fd",
+  measurementId: "G-KXY1N3G6V2",
+};
+// Init
+const app = initializeApp(firebaseConfig);
+export const db = getFirestore(app);
+export const auth = getAuth(app);
+auth.useDeviceLanguage();
+export const analytics = typeof window !== "undefined" ? getAnalytics(app) : null;
+export const messaging =
+  typeof window !== "undefined" && "serviceWorker" in navigator
+    ? getMessaging(app)
+    : null;
+// Ask permission + get FCM token
+export const requestNotificationPermission = async () => {
+  if (!messaging) return null;
+  try {
+    const permission = await Notification.requestPermission();
+    if (permission === "granted") {
+      return await getToken(messaging, {
+        vapidKey:
+"BKxvxhk5f2b4FJxUjhSoj4FuUKKs6_3elWsr3HoUBVD0XiqFh8_BXDnedDXiuFhqwzqhVxIkHGvdNDhqY
+Ta5DUg",
+      });
+    }
+  } catch (e) {
+    console.error("FCM error:", e);
+  }
+  return null;
+};
+// Foreground messages
+export const onMessageListener = () =>
+  messaging
+    ? new Promise((resolve) => onMessage(messaging, (p) => resolve(p)))
+    : Promise.resolve();
+export default app;
+--- PAGE 82 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 59
+import {
+  collection, doc, addDoc, updateDoc, deleteDoc,
+  getDocs, getDoc, query, where, orderBy, limit, onSnapshot, serverTimestamp
+} from "firebase/firestore";
+import { db } from "./firebase";
+import { User, EmotionLog, ForumPost } from "./supabase";
+const COL = {
+  users: "users",
+  emotions: "emotionLogs",
+  posts: "forumPosts",
+  chat: "chatMessages",
+  community: "communityMessages",
+};
+// ---------- Users ----------
+export const createUser = (data: Omit<User, "id">) =>
+  addDoc(collection(db, COL.users), { ...data, createdAt: serverTimestamp() });
+export const updateUser = (id: string, data: Partial<User>) =>
+  updateDoc(doc(db, COL.users, id), { ...data, updatedAt: serverTimestamp() });
+export const getUser = async (id: string) => {
+  const snap = await getDoc(doc(db, COL.users, id));
+  return snap.exists() ? { id: snap.id, ...snap.data() } as User : null;
+};
+export const getUserByEmail = async (email: string) => {
+  const q = query(collection(db, COL.users), where("email", "==", email));
+  const docs = await getDocs(q);
+  return docs.empty ? null : { id: docs.docs[0].id, ...docs.docs[0].data() } as User;
+};
+export const getAllUsers = async () =>
+  (await getDocs(collection(db, COL.users))).docs.map(d => ({ id: d.id, ...d.data() })) as User[];
+export const deleteUser = (id: string) => deleteDoc(doc(db, COL.users, id));
+// ---------- Emotions ----------
+export const createEmotionLog = (d: Omit<EmotionLog, "id" | "timestamp">) =>
+  addDoc(collection(db, COL.emotions), { ...d, timestamp: serverTimestamp() });
+firestoreService.ts
+--- PAGE 83 ---
+HEALYTICS
+BACHELOR OF COMPUTER APPLICATIONS 60
+ 
+export const getEmotionLogs = async (uid: string) =>
+  (await getDocs(query(
+    collection(db, COL.emotions),
+    where("userId", "==", uid),
+    orderBy("timestamp", "desc"),
+    limit(50)
+  ))).docs.map(d => ({ id: d.id, ...d.data() })) as EmotionLog[];
+// ---------- Forum ----------
+export const createPost = (d: Omit<ForumPost, "id" | "timestamp">) =>
+  addDoc(collection(db, COL.posts), { ...d, timestamp: serverTimestamp(), likes: 0 });
+export const getPosts = async () =>
+  (await getDocs(query(collection(db, COL.posts), orderBy("timestamp", "desc"), limit(50))))
+    .docs.map(d => ({ id: d.id, ...d.data() })) as ForumPost[];
+export const updatePost = (id: string, d: Partial<ForumPost>) =>
+  updateDoc(doc(db, COL.posts, id), { ...d, updatedAt: serverTimestamp() });
+// ---------- Chat ----------
+export const createChatMessage = (d: any) =>
+  addDoc(collection(db, COL.chat), { ...d, timestamp: serverTimestamp() });
+export const getChatMessages = async () =>
+  (await getDocs(query(collection(db, COL.chat), orderBy("timestamp", "asc"), limit(100))))
+    .docs.map(d => ({ id: d.id, ...d.data() }));
+// ---------- Community ----------
+export const createCommunityMessage = (d: any) =>
+  addDoc(collection(db, COL.community), { ...d, timestamp: serverTimestamp() });
+export const getCommunityMessages = async () =>
+  (await getDocs(query(collection(db, COL.community), orderBy("timestamp", "asc"), limit(100))))
+    .docs.map(d => ({ id: d.id, ...d.data() }));
+// ---------- Subscriptions ----------
+export const subscribeTo = (col: string, cb: (d: any[]) => void) =>
+  onSnapshot(collection(db, col), snap =>
+    cb(snap.docs.map(d => ({ id: d.id, ...d.data() })))
+  );
+--- PAGE 84 ---
+[No text]

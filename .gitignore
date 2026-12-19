@@ -1,0 +1,41 @@
+# Node
+node_modules/
+dist/
+.bundle/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Expo / React Native
+.expo/
+.expo-dev-tools/
+.expo-shared/
+.expo-web/
+
+# Build artifacts
+android/
+ios/
+web-build/
+
+# VS Code
+.vscode/
+
+# macOS & Windows junk
+.DS_Store
+Thumbs.db
+
+# Android / Gradle / IDE / Large archives
+.gradle/
+.idea/
+build/
+local.properties
+*.apk
+*.aab
+*.zip
+*.tar
+venv/
+.venv/
+.env.*
+!.env.example
